@@ -1,4 +1,6 @@
-MVP = Minimum Viable Product = The minimum features needed for this to be a video game that someone could play
+MVP = Minimum Viable Product = The minimum features needed for this to be a video game that someone could play.
+
+I expect to refine and cut down this list in the coming weeks, and into the development of the first prototype.
 
 # Driving Gameplay
 
