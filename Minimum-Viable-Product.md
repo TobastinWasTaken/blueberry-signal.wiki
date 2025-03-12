@@ -1,6 +1,4 @@
-# Minimum features for a shareable prototype:
-
-## Driving Gameplay
+# Driving Gameplay
 
 Mechanics:
 * Get Gamepad Input
@@ -49,7 +47,7 @@ Sounds:
   * Medium
   * Heavy
 
-## Test Level
+# Test Level
 
 Geometry:
 * Base Terrain
@@ -78,7 +76,7 @@ Scripting:
 * Basic Checkpoint-based time trial
 * Start and End Logic
 
-## UI
+# UI
 
 General:
 * Gamepad Menu Navigation
