@@ -9,6 +9,7 @@ Mechanics:
 * Turning / Drifting
 * Friction (Rolling vs. Sliding)
 * Static Charge Buildup
+* Display Charge Level on Model
 * Hover Mode
 * Hover Boost
 
@@ -26,6 +27,7 @@ Effects:
 * Wheel Static Electricity
 * Electric Arcs
 * Booster Exhaust
+* Ambient Dust/Wind Particles
 
 Sounds:
 * Engine Loop
@@ -46,3 +48,54 @@ Sounds:
   * Light
   * Medium
   * Heavy
+
+## Test Level
+
+Geometry:
+* Base Terrain
+* Road Layout
+* Start Point
+* Checkpoints
+
+Mechanics:
+* Different Surface Types (Road/Dirt/Offroad)
+* Water (?)
+* Collidable Obstacles
+* Boost Panels
+
+Models:
+* Spline Road
+* Basic Start Line
+* Basic Checkpoint
+* Placeholder Obstacles
+  * Small
+  * Medium
+  * Large
+
+Scripting:
+* Controls Hints
+* Playable Tutorial (?)
+* Basic Checkpoint-based time trial
+* Start and End Logic
+
+## UI
+
+General:
+* Gamepad Menu Navigation
+* Title Screen
+* Pause Screen
+* Quit to Desktop
+
+Accessibility Options:
+* Gamepad Remapping
+* Auto Accelerate
+* Toggle/Hold to Hover
+* Scale Camera Effects (Shake/Tilt/FOV)
+
+Gameplay:
+* Speedometer
+* Charge Level
+* Aim Reticle
+* Waypoint Marker
+* Race Start Countdown
+* Print Message to Screen
