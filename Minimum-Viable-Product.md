@@ -21,7 +21,7 @@ Models:
 * Boosters
 
 Effects:
-* Fake "Suspension"
+* Fake IK "Suspension"
 * Tire Tracks
 * Peelout Smoke
 * Wheel Static Electricity
