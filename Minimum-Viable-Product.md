@@ -15,7 +15,6 @@ Mechanics:
 * Display Charge Level on Model
 * Hover Mode
 * Hover Boost
-* Camera Shake/Tilt/FOV
 
 Models:
 * Car Frame
@@ -32,6 +31,7 @@ Effects:
 * Electric Arcs
 * Booster Exhaust
 * Ambient Dust/Wind Particles
+* Camera Shake/Tilt/FOV
 
 Sounds:
 * Engine Loop
