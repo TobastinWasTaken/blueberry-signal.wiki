@@ -5,7 +5,7 @@ I expect to refine and cut down this list in the coming weeks, and into the deve
 # Driving Gameplay
 
 Mechanics:
-* Get Gamepad Input
+* ~~Get Gamepad Input~~
 * Accelerating
 * Braking
 * Turning / Drifting
@@ -17,7 +17,7 @@ Mechanics:
 * Hover Boost
 
 Models:
-* Car Frame
+* ~~Car Frame~~
 * Car Wheels
 * Battery Pack
 * Hover Pads
