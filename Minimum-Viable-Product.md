@@ -9,11 +9,13 @@ Mechanics:
 * Accelerating
 * Braking
 * Turning / Drifting
+* Third Person Camera
 * Friction (Rolling vs. Sliding)
 * Static Charge Buildup
 * Display Charge Level on Model
 * Hover Mode
 * Hover Boost
+* Camera Shake/Tilt/FOV
 
 Models:
 * Car Frame
