@@ -42,6 +42,8 @@ Sounds:
 * Engage Hover
 * Wheels Fold Up
 * Tesla Coil Charge
+  * Base Loop
+  * Done Charging Feedback
 * Disengage Hover
 * Wheels Fold Down
 * Booster Fire
